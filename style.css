@@ -1,0 +1,334 @@
+/* VARIABLES THEME CLAIR (PASTEL) */
+:root {
+    --bg-color: #fcf9f9; /* Blanc très légèrement rosé */
+    --sidebar-bg: #bde0fe; /* Bleu pastel */
+    --sidebar-text: #2c3e50;
+    --text-color: #4a4a4a;
+    --primary-color: #ffafcc; /* Rose pastel vibrant */
+    --secondary-color: #a2d2ff;
+    --card-bg: rgba(255, 255, 255, 0.65); /* Transparence effet verre */
+    --input-bg: rgba(255, 255, 255, 0.8);
+    
+    /* Couleurs des ondes */
+    --wave1: rgba(255, 175, 204, 0.5);
+    --wave2: rgba(162, 210, 255, 0.5);
+    --wave3: rgba(189, 224, 254, 0.3);
+    --wave4: var(--bg-color);
+}
+
+/* VARIABLES THEME SOMBRE */
+body.dark-mode {
+    --bg-color: #12121a;
+    --sidebar-bg: #1a1a24;
+    --sidebar-text: #e0e0e0;
+    --text-color: #e0e0e0;
+    --primary-color: #ffafcc;
+    --secondary-color: #a2d2ff;
+    --card-bg: rgba(30, 30, 40, 0.65);
+    --input-bg: rgba(40, 40, 55, 0.8);
+
+    /* Couleurs des ondes (plus discrètes en sombre) */
+    --wave1: rgba(255, 175, 204, 0.15);
+    --wave2: rgba(162, 210, 255, 0.15);
+    --wave3: rgba(189, 224, 254, 0.05);
+    --wave4: var(--bg-color);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    transition: background-color 0.4s, color 0.4s;
+    overflow-x: hidden;
+}
+
+/* TYPOGRAPHIE */
+.large-text { font-size: 2.5rem; font-weight: bold; margin-bottom: 10px; }
+.medium-text { font-size: 1.5rem; font-weight: 500; color: var(--primary-color); margin-bottom: 15px; }
+.small-text { font-size: 0.9rem; opacity: 0.7; margin-bottom: 5px; font-style: italic; }
+.normal-text { font-size: 1.1rem; line-height: 1.6; }
+.section-title { font-size: 2rem; border-bottom: 3px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 40px; }
+.mt-50 { margin-top: 50px; }
+.p-20 { padding: 20px; border-radius: 8px; }
+
+/* BARRE DE NAVIGATION */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: var(--sidebar-bg);
+    color: var(--sidebar-text);
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 20px;
+    transition: 0.4s;
+    z-index: 100;
+}
+.profile-info h2 { font-size: 1.5rem; margin-bottom: 5px; }
+.profile-info p { color: var(--primary-color); font-weight: bold; filter: brightness(0.8); }
+
+.nav-links { list-style: none; }
+.nav-links li { margin: 20px 0; }
+.nav-links a {
+    color: var(--sidebar-text);
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    opacity: 0.7;
+}
+.nav-links a:hover, .nav-links a.active {
+    color: var(--primary-color);
+    opacity: 1;
+    font-weight: bold;
+}
+
+/* BOUTON MODE SOMBRE */
+.theme-btn {
+    background: transparent;
+    border: 2px solid var(--sidebar-text);
+    color: var(--sidebar-text);
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 20px 0;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.theme-btn:hover {
+    background: var(--sidebar-text);
+    color: var(--sidebar-bg);
+}
+
+.social-links a { color: var(--sidebar-text); font-size: 1.5rem; margin-right: 15px; transition: 0.3s; }
+.social-links a:hover { color: var(--primary-color); }
+
+/* CONTENU PRINCIPAL */
+.content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 0;
+    position: relative;
+    z-index: 10; /* Au dessus des ondes */
+}
+.section-page { min-height: 100vh; padding: 80px 10%; display: flex; flex-direction: column; justify-content: center; }
+.row-layout { flex-direction: row; align-items: center; justify-content: space-between; }
+.left-col { flex: 1; padding-right: 40px; }
+.left-col img { width: 100%; max-width: 400px; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.right-col { flex: 1.5; }
+.split-layout { display: flex; justify-content: space-between; gap: 40px; }
+.left-split, .right-split { flex: 1; }
+.left-split h3, .right-split h3 { margin-bottom: 20px; color: var(--primary-color); }
+
+/* EFFET GLASSMORPHISM POUR TOUTES LES CARTES */
+.card-glass {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px); /* L'effet verre qui floute ce qu'il y a derrière */
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+    transition: 0.4s;
+}
+
+.timeline-item { padding: 20px; margin-bottom: 20px; border-left: 4px solid var(--primary-color); }
+
+.projects-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;
+    max-height: 600px; overflow-y: auto; padding-bottom: 20px;
+}
+.project-card { padding: 15px; cursor: pointer; }
+.project-card:hover { transform: translateY(-5px); border-color: var(--primary-color); }
+.project-card img { width: 100%; border-radius: 8px; margin-bottom: 15px; }
+
+.styled-list { list-style: none; }
+.styled-list li { margin-bottom: 10px; padding-left: 20px; position: relative; }
+.styled-list li::before { content: "▹"; position: absolute; left: 0; color: var(--primary-color); font-weight: bold; }
+
+.contact-form { padding: 40px; }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: bold; }
+.form-group input, .form-group textarea { width: 100%; padding: 12px; background: var(--input-bg); border: 1px solid rgba(0,0,0,0.1); color: var(--text-color); border-radius: 8px; outline: none;}
+.btn-submit { background: var(--primary-color); color: white; padding: 12px 30px; border: none; border-radius: 8px; cursor: pointer; font-size: 1.1rem; font-weight: bold; transition: 0.3s;}
+.btn-submit:hover { filter: brightness(1.1); box-shadow: 0 4px 15px var(--primary-color); }
+
+/* ANIMATION DES ONDES (BACKGROUND DYNAMIQUE) */
+.wave-container {
+    position: fixed;
+    bottom: 0;
+    left: 250px;
+    width: calc(100% - 250px);
+    height: 35vh;
+    z-index: 1; /* Derrière le contenu (z-index 10) mais visible */
+    pointer-events: none; /* Empêche les clics accidentels sur le SVG */
+}
+.waves {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 100px;
+    max-height: 350px;
+}
+.wave1 { fill: var(--wave1); }
+.wave2 { fill: var(--wave2); }
+.wave3 { fill: var(--wave3); }
+.wave4 { fill: var(--wave4); }
+
+.parallax > use { animation: move-forever 25s cubic-bezier(.55,.5,.45,.5) infinite; }
+.parallax > use:nth-child(1) { animation-delay: -2s; animation-duration: 7s; }
+.parallax > use:nth-child(2) { animation-delay: -3s; animation-duration: 10s; }
+.parallax > use:nth-child(3) { animation-delay: -4s; animation-duration: 13s; }
+.parallax > use:nth-child(4) { animation-delay: -5s; animation-duration: 20s; }
+
+@keyframes move-forever {
+    0% { transform: translate3d(-90px,0,0); }
+    100% { transform: translate3d(85px,0,0); }
+}
+
+/* MODALE (POP-UP) */
+.modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.6); backdrop-filter: blur(5px); }
+.modal-content { margin: 5% auto; padding: 40px; width: 60%; position: relative; }
+.close-btn { color: var(--text-color); float: right; font-size: 28px; font-weight: bold; cursor: pointer; }
+.close-btn:hover { color: var(--primary-color); }
+
+/* Style pour la liste principale */
+.specialite-list {
+    list-style-type: none; /* On enlève les points noirs moches */
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+/* Style pour le premier niveau (le mot "Spécialité") */
+.specialite-list > li {
+    font-weight: bold;
+    color: var(--text-color); /* À adapter selon ton thème */
+    margin-bottom: 5px;
+}
+
+/* Style pour la sous-liste (les matières) */
+.specialite-list ul {
+    list-style-type: none;
+    padding-left: 20px; /* C'est ici qu'on gère l'indentation */
+    border-left: 1px solid rgba(255, 255, 255, 0.3); /* Petite ligne verticale élégante */
+    margin-left: 5px;
+    margin-top: 5px;
+}
+
+.specialite-list ul li {
+    font-weight: normal;
+    font-size: 0.9em;
+    padding: 2px 0;
+    position: relative;
+}
+
+/* Optionnel : Ajouter un petit tiret devant chaque matière */
+.specialite-list ul li::before {
+    content: "•";
+    color: #00d4ff; /* Une couleur qui pop */
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+
+/* La fenêtre de fond (overlay) */
+#projectModal {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(2px); /* Optionnel : flou d'arrière-plan */
+    overflow-y: auto; /* Permet le scroll si la modale est trop longue */
+}
+
+/* Le contenu de la modale */
+.modal-content {
+    background: var(--bg-color); /* Ton style glassmorphism */
+    margin: 5% auto; /* 5% du haut pour laisser de l'espace */
+    padding: 20px;
+    width: 80%;
+    max-width: 700px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+    max-height: 90vh; /* La modale ne dépassera jamais 90% de la hauteur de l'écran */
+    overflow-y: auto; /* Scroll interne si le texte est trop long */
+}
+
+/* Fix pour l'image trop grande */
+#modalImg {
+    width: 100%;           /* Prend toute la largeur disponible */
+    max-height: 300px;     /* On limite la hauteur pour ne pas manger tout l'écran */
+    object-fit: contain;   /* L'image garde ses proportions sans être déformée */
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: block;
+}
+
+.liste-objectifs li {
+    margin-left: 20px; /* Ajuste la valeur selon l'indentation voulue */
+    list-style-position: inside; /* Optionnel : garde la puce alignée avec le texte décalé */
+}
+
+h4 {
+    font-weight: normal;
+}
+
+
+.fa-github:hover {
+     font-size: 1.5rem;
+    transition: transform 0.3s ease;
+    transform: scale(1.2);
+    color: #adb5bd; /* Un gris clair au survol */
+}
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    margin: 20px 0;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel-slide {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide img {
+    width: 100%; /* Une image à la fois */
+    flex-shrink: 0;
+    border-radius: 10px;
+}
+
+.prev-btn, .next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.prev-btn { left: 10px; }
+.next-btn { right: 10px; }

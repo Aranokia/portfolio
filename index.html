@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Eva CHEN</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="profile-info">
+            <h2>Eva CHEN</h2>
+            <p>Étudiante BUT Informatique</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#accueil" class="active">Accueil</a></li>
+            <li><a href="#parcours">Parcours</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <button id="theme-toggle" class="theme-btn">
+            <i class="fas fa-moon"></i> <span>Mode Sombre</span>
+        </button>
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/eva-chen-b91b6238a/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/evachen-eeviee" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+    </nav>
+
+    <main class="content">
+        
+        <section id="accueil" class="section-page row-layout">
+            <div class="left-col photo-container">
+                <img src="img/photosite.jpg" alt="Ma Photo">
+            </div>
+            <div class="right-col text-container">
+                <h1 class="large-text">Eva CHEN</h1>
+                <h2 class="medium-text">Étudiante en Informatique / Développeuse</h2>
+                <p class="small-text">Passionnée par le développement de site et de logiciel, je suis actuellement étudiante en BUT Informatique parcours Réalisation d'application à l'IUT de Lille à Villeneuve D'Ascq. Je suis en recherche d'une alternance pour ma troisième année pour mettre en pratique mes compétences et contribuer à des projets ambitieux.</p>
+            </div>
+        </section>
+
+        <section id="parcours" class="section-page">
+            <h2 class="section-title">Parcours</h2>
+            <div class="split-layout">
+                <div class="left-split">
+                    <h3>Formation</h3>
+                    <div class="timeline-item card-glass">
+                        <h4 class="large-text">BUT Informatique</h4>
+                        <p class="medium-text">IUT de Lille - Villeneuve d'Ascq</p>
+                        <p class="small-text">Sept. 2024 - Présent</p>
+                        <p class="normal-text">Apprentissage des bases de l'algorithmique, programmation orientée objet, bases de données et conception web.</p>
+                    </div>
+                        <div class="timeline-item card-glass">
+                            <h4 class="large-text">Baccalauréat Mention Bien</h4>
+                            <p class="medium-text">Ensemble Scolaire La Salle Lille</p>
+                            <p class="small-text">Sept. 2019 - Juin 2024</p>
+                            
+                            <div class="content-list">
+                                <p class="normal-text">Baccalauréat Général</p>
+                                <ul class="specialite-list">
+                                    <li>Spécialité
+                                        <ul>
+                                            <li>Anglais Monde Contemporain</li>
+                                            <li>Numérique Science Informatique</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="right-split">
+                    <h3>Expériences Professionnelles</h3>
+                    <div class="timeline-item card-glass">
+                        <h4 class="large-text">Les-Tilleuls.coop</h4>
+                        <p class="medium-text">Stagiaire Développeuse BackEnd</p>
+                        <p class="small-text">Avril 2026 - Juin 2026</p>
+                        <div class="content-list">
+                            <p class="normal-text">
+                                <strong>Développement d'une application interne de ticketing :</strong> 
+                                Maîtrise de l'écosystème <strong>PHP</strong> pour la conception d'une architecture robuste (Front-end & Back-end).
+                            </p>
+                            <ul class="experience-details">
+                                <li>
+                                    <strong>Open Source & Innovation :</strong> Création d'une application de démonstration pour le bundle <code>php-redis-om</code>, facilitant l'intégration de la persistance de données haute performance.
+                                </li>
+                                <li>
+                                    <strong>Projet Client :</strong> Pilotage technique du cycle complet (conception, tests et déploiement) pour une solution métier sur mesure.
+                                </li>
+                            </ul>
+                        </div>                   
+                    </div>
+                    <div class="timeline-item card-glass">
+                        <h4 class="large-text">HONDU</h4>
+                        <p class="medium-text">Serveuse</p>
+                        <p class="small-text">Janvier 2021 - Présent</p>
+                        <div class="content-list">
+                          <div class="content-list">
+                            <p class="normal-text">
+                                <strong>Service & Relation Client :</strong> 
+                                Ambassadrice de l'établissement auprès de la clientèle et des partenaires logistiques (fournisseurs, prestataires de livraison).
+                            </p>
+                            <ul class="experience-details">
+                                <li>
+                                    <strong>Gestion Flux & Logistique :</strong> Gestion des multiples commandes (sur place, téléphone, plateformes numériques) avec une optimisation constante du temps d'attente.
+                                </li>
+                                <li>
+                                    <strong>Mentorat & Management :</strong> Formation et encadrement des nouveaux apprentis, transmission des standards d'excellence et gestion de la motivation d'équipe.
+                                </li>
+                                <li>
+                                    <strong>Efficacité Opérationnelle :</strong> Grande autonomie et polyvalence sur l'ensemble des postes pour garantir la fluidité du service en période de forte affluence.
+                                </li>
+                            </ul>
+                          </div>
+                        </div>                   
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="section-page">
+            <h2 class="section-title">Projets Informatiques</h2>
+            <div class="projects-grid">
+                <div class="project-card card-glass" onclick="openModal('hondu')">
+                    <img src="img/Logo HONDU Clean.png" alt="HONDU">
+                    <h3 class="project-title">HONDU</h3>
+                    <p class="medium-text">HTML, CSS, JS</p>
+                </div>
+
+                <div class="project-card card-glass" onclick="openModal('redis')">
+                    <img src="img/redis.png" alt="Redis Demo">
+                    <h3 class="project-title">Démo php-redis-om</h3>
+                    <h3 id="modalContext" class="medium-text"></h3>
+                    <p class="medium-text">PHP</p>
+                </div>
+                 <div class="project-card card-glass" onclick="openModal('warsteroids')">
+                    <img src="img/logoJeuSansFond.jpg" alt="Warsteroid">
+                    <h3 class="project-title">Warsteroids</h3>
+                    <p class="medium-text">HTML, CSS, TS</p>
+                </div>
+                 <div class="project-card card-glass" onclick="openModal('labyfelemwane')">
+                    <img src="img/Labyfelemwane.PNG" alt="Labyrinthe">
+                    <h3 class="project-title">Labyfélemwane</h3>
+                    <p class="medium-text">Java / JavaFX</p>
+                </div>
+                 <div class="project-card card-glass" onclick="openModal('Risk')">
+                    <img src="img/Risk.png" alt="0Risk">
+                    <h3 class="project-title">0 Risk</h3>
+                    <p class="medium-text">IJava</p>
+                </div>
+            </div>
+
+            <div class="skills-summary split-layout mt-50">
+                <div class="left-split card-glass p-20">
+                    <h3>Compétences Techniques</h3>
+                    <ul class="styled-list">
+                        <li>Algorithmique & Structures de données</li>
+                        <li>Méthodologie Agile (Scrum)</li>
+                        <li>Gestion de versions (Git, GitHub)</li>
+                    </ul>
+                </div>
+                <div class="right-split card-glass p-20">
+                    <h3>Langages & Outils Informatiques</h3>
+                    <ul class="styled-list">
+                        <li>Java, Python, C</li>
+                        <li>HTML, CSS, JavaScript, PHP</li>
+                        <li>SQL, NoSQL, PostgreSQL</li>
+                        <li>Docker, Figma</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="profil" class="section-page">
+            <h2 class="section-title">Profil</h2>
+            <div class="split-layout">
+                <div class="left-split card-glass p-20">
+                    <h3>Soft Skills</h3>
+                    <ul class="styled-list">
+                        <li>Travail en équipe</li>
+                        <li>Résolution de problèmes</li>
+                        <li>Curiosité et adaptabilité</li>
+                        <li>Autonomie</li>
+                    </ul>
+                </div>
+                <div class="right-split card-glass p-20">
+                    <h3>Langues Parlées</h3>
+                    <ul class="styled-list">
+                        <li><strong>Chinois :</strong> HSK4</li>
+                        <li><strong>Anglais :</strong> Niveau B2 (Certification Cambridge)</li>
+                        <li><strong>Allemand :</strong> Notions de base</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="interests-section card-glass p-20 mt-50">
+                <h3>Centres d'intérêt</h3><br>
+                <ul class="styled-list">
+                    <li>Jeux de société de stratégie</li>
+                    <li>Création graphique / Artistique</li>
+                    <li>Voyage - Asie</li>
+                    <li>Musique - Tout genre</li>
+                    <li>Cuisine</li>
+                    <li>Jeu Vidéo</li>
+                    <li>Lecture - Ecriture de nouvelle</li>
+                      </ul>
+            </div>
+                
+        </section>
+
+        <section id="contact" class="section-page">
+            <h2 class="section-title">Me Contacter</h2>
+            <form action="#" method="POST" class="contact-form card-glass">
+                <div class="form-group">
+                    <label for="name">Nom / Entreprise :</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <div class="wave-container">
+        <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+            <defs>
+                <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+            </defs>
+            <g class="parallax">
+                <use xlink:href="#gentle-wave" x="48" y="0" class="wave1" />
+                <use xlink:href="#gentle-wave" x="48" y="3" class="wave2" />
+                <use xlink:href="#gentle-wave" x="48" y="5" class="wave3" />
+                <use xlink:href="#gentle-wave" x="48" y="7" class="wave4" />
+            </g>
+        </svg>
+    </div>
+
+    <div id="projectModal" class="modal">
+    <div class="modal-content card-glass">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <img id="modalImg" src="" alt="Image projet" style="width: 100%; border-radius: 8px;">
+        
+        <h2 id="modalTitle" class="large-text"></h2>
+        
+
+        <div id="modalDesc" class="normal-text"></div>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
